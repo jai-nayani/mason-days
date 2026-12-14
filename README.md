@@ -21,6 +21,10 @@ Open **Campus map** (M) and search any of about 100 campus buildings. Choose **G
 
 For a challenge, choose **Find it without a map** on a building or **My walks → Find a random building**. The minimap and arrows disappear and a timer starts. When you arrive, **Copy challenge** gives you a link that starts a friend at the Johnson Center on the same hunt.
 
+## Fly over campus
+
+Press **F** (or **Drone**) to rise above campus. Drag to orbit, scroll to zoom, WASD to fly, and **Space** to land your walker where you are looking. Press **H** to hide the controls for a clean screen recording.
+
 ## Share a route
 
 Select **My walks → Start recording**, walk your route, then select **Finish walk → Finish & save**. Choose **Copy link** to share a replay with a friend, or **Export file** for a portable copy. Anyone with the link can see the walk name and the path inside the simulator. Saved walks stay in this browser. The game does not capture your actual location.

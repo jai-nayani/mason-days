@@ -15,6 +15,12 @@ Explore 18 stops, from Johnson Center and Fenwick Library to Mason Pond and Eagl
 | R | My walks |
 | Esc | Settings or stop replay |
 
+## Find your way
+
+Open **Campus map** (M) and search any of about 100 campus buildings. Choose **Guide me** for gold arrows along a walking route, or **Jump there** to go straight to it.
+
+For a challenge, choose **Find it without a map** on a building or **My walks → Find a random building**. The minimap and arrows disappear and a timer starts. When you arrive, **Copy challenge** gives you a link that starts a friend at the Johnson Center on the same hunt.
+
 ## Share a route
 
 Select **My walks → Start recording**, walk your route, then select **Finish walk → Finish & save**. Choose **Copy link** to share a replay with a friend, or **Export file** for a portable copy. Anyone with the link can see the walk name and the path inside the simulator. Saved walks stay in this browser. The game does not capture your actual location.

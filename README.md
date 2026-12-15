@@ -25,6 +25,10 @@ For a challenge, choose **Find it without a map** on a building or **My walks �
 
 Press **F** (or **Drone**) to rise above campus. Drag to orbit, scroll to zoom, WASD to fly, and **Space** to land your walker where you are looking. Press **H** to hide the controls for a clean screen recording.
 
+## Ride and people-watch
+
+Press **B** (or **Ride**) to switch between walking, a bike and an e-scooter. Campus is busy around you: students, joggers, professors and dog walkers head between buildings and step aside for each other and for you. On a slower device, pick **Low** in Settings → Graphics for a lighter crowd.
+
 ## Share a route
 
 Select **My walks → Start recording**, walk your route, then select **Finish walk → Finish & save**. Choose **Copy link** to share a replay with a friend, or **Export file** for a portable copy. Anyone with the link can see the walk name and the path inside the simulator. Saved walks stay in this browser. The game does not capture your actual location.
